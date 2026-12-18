@@ -6,4 +6,4 @@ def first_page(resources):
 
 
 def resources_count(resources):
-    return len(resources)git add catalog.py
+    return len(resources)
