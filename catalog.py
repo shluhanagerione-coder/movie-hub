@@ -1,5 +1,5 @@
-PAGE_SIZE = 10
-
-
 def first_page(resources):
-    return resources[:PAGE_SIZE]
+    return resources[:5]
+
+def resources_count(resources):
+    return len(resources)
